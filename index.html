@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tombola di Natale</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="background">
+
+    <div class="main-container">
+        <h1 class="titolo-natale">TOMBOLA</h1>
+
+        <div class="estrazione-container">
+            <div id="numero-corrente" class="pallina">?</div>
+            <p class="ultimo-testo">Numero Estratto</p>
+        </div>
+
+        <div class="comandi">
+            <button id="btn-estrai" class="button btn-gioca">Estrai Numero</button>
+            <button id="btn-reset" class="button btn-reset">Nuova Partita</button>
+
+            <button id="btn-musica" class="button btn-musica">🎵 Play</button>
+
+            <audio id="audio-natale" loop>
+                <source src="assets/canzone.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div id="tabellone" class="tabellone">
+            </div>
+    </div>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
